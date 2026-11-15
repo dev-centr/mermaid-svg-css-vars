@@ -1,5 +1,12 @@
 = Changelog
 
+== 2026-11-15
+
+=== README contents list
+
+* The README contents list now sits under the header inside the expander.
+* Detail: link:changelog-details/2026-11-15%20-%20readme-contents-list.adoc[README contents list].
+
 == Unreleased
 
 == 0.1.3 — 2026-09-10
