@@ -6,6 +6,7 @@
 
 * The published package name is `@devcentr/mermaid-svg-css-vars`.
 * The Themed SVG dependency is `@devcentr/themed-svg`.
+* 0.1.4 is the first release published by the GitHub Actions trusted publisher.
 
 == 2026-11-15
 
