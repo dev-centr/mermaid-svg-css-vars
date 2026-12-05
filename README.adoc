@@ -53,7 +53,7 @@ toc::[]
 
 Mermaid adapter that post-processes rendered SVG for responsive web embedding and can apply the generator-neutral https://github.com/dev-centr/themed-svg[Themed SVG] standard.
 
-Package: `@dev-centr/mermaid-svg-css-vars`
+Package: `@devcentr/mermaid-svg-css-vars`
 
 Mermaid derives theme colors with *khroma* from *concrete* color values, so CSS custom properties cannot be used as renderer inputs. The legacy API rewrites emitted colors to `var(--mermaid-primaryColor, #resolvedFallback)`. Those variables can be controlled when the SVG is inline; a page's CSS does not cross into an SVG loaded through `<img>`.
 
@@ -64,7 +64,7 @@ Mermaid derives theme colors with *khroma* from *concrete* color values, so CSS 
 
 [source,bash]
 ----
-pnpm add @dev-centr/mermaid-svg-css-vars
+pnpm add @devcentr/mermaid-svg-css-vars
 ----
 
 ++++
@@ -78,7 +78,7 @@ import {
   rewriteMermaidSvgCssVars,
   normalizeMermaidSvgForWeb,
   prepareMermaidSvgForWeb,
-} from '@dev-centr/mermaid-svg-css-vars';
+} from '@devcentr/mermaid-svg-css-vars';
 
 const ready = prepareMermaidSvgForWeb(svg, {
   themeVariables,
@@ -94,7 +94,7 @@ New integrations should use an explicit Themed SVG manifest. Mermaid is the sour
 
 [source,ts]
 ----
-import { prepareThemedMermaidSvg } from '@dev-centr/mermaid-svg-css-vars';
+import { prepareThemedMermaidSvg } from '@devcentr/mermaid-svg-css-vars';
 
 const result = prepareThemedMermaidSvg(renderedMermaidSvg, manifest, {
   mode: 'host',
@@ -111,7 +111,7 @@ either transform reports an error:
 ----
 import {
   prepareThemedMermaidSvgDualOutput,
-} from '@dev-centr/mermaid-svg-css-vars';
+} from '@devcentr/mermaid-svg-css-vars';
 
 const { standaloneSvg, hostSvg, diagnostics } =
   prepareThemedMermaidSvgDualOutput(renderedMermaidSvg, manifest, {
@@ -120,7 +120,7 @@ const { standaloneSvg, hostSvg, diagnostics } =
   });
 ----
 
-The adapter consumes the published `@dev-centr/themed-svg` package.
+The adapter consumes the published `@devcentr/themed-svg` package.
 
 === CLI
 

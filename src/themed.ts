@@ -4,7 +4,7 @@ import {
   type ThemedSvgManifest,
   type TransformOptions,
   type TransformResult,
-} from '@dev-centr/themed-svg';
+} from '@devcentr/themed-svg';
 
 export type DualOutputKind = 'standalone-adaptive' | 'host';
 
@@ -81,4 +81,4 @@ export type {
   ThemedSvgManifest,
   TransformOptions,
   TransformResult,
-} from '@dev-centr/themed-svg';
+} from '@devcentr/themed-svg';

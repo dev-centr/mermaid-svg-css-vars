@@ -8,9 +8,9 @@ importers:
 
   .:
     dependencies:
-      '@dev-centr/themed-svg':
+      '@devcentr/themed-svg':
         specifier: ^0.2.2
-        version: 0.2.2
+        version: 0.2.3
     devDependencies:
       '@types/node':
         specifier: ^22.15.0
@@ -21,8 +21,8 @@ importers:
 
 packages:
 
-  '@dev-centr/themed-svg@0.2.2':
-    resolution: {integrity: sha512-X8TVtKPtgOIR8idQdB74s0TH/OSFISRnbphECOGWErrX3Qq3Pn0pvlCv+xwtljdlG6xBBE+D/46sboOYZuoWqQ==}
+  '@devcentr/themed-svg@0.2.3':
+    resolution: {integrity: sha512-Iw4Uh90Vv4Ro8iJTF5b6mGa7ttK5L0yHWMZSDew9qQ3+lhR29xU85wsTbEjHAAvHQxMqyHtTw7BSbB8o2H30lg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -79,7 +79,7 @@ packages:
 
 snapshots:
 
-  '@dev-centr/themed-svg@0.2.2':
+  '@devcentr/themed-svg@0.2.3':
     dependencies:
       '@xmldom/xmldom': 0.8.15
       color-name: 2.1.1
